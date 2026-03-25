@@ -1,0 +1,577 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\WebCUOI.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebCUOI.kpwrpnzv3p.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\anhdep1.jpg",
+      "PackagePath": "staticwebassets\\images\\anhdep1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\anhdep2.jpg",
+      "PackagePath": "staticwebassets\\images\\anhdep2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\anhdep3.jpg",
+      "PackagePath": "staticwebassets\\images\\anhdep3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\anhdep4.jpg",
+      "PackagePath": "staticwebassets\\images\\anhdep4.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi1.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi2.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi3.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi4.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi4.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi4.webp",
+      "PackagePath": "staticwebassets\\images\\aocuoi4.webp"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi5.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi5.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi5.webp",
+      "PackagePath": "staticwebassets\\images\\aocuoi5.webp"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi6.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi6.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi6.webp",
+      "PackagePath": "staticwebassets\\images\\aocuoi6.webp"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi7.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi7.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\08eb9ea7-6d92-488c-9426-806b63fb14b3.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\08eb9ea7-6d92-488c-9426-806b63fb14b3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\1911dd46-a9d6-4985-8dfc-0c31f5b087b5.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\1911dd46-a9d6-4985-8dfc-0c31f5b087b5.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\1e3ae9a5-fff4-4558-b49e-44cad7e66bab.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\1e3ae9a5-fff4-4558-b49e-44cad7e66bab.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\2654a959-6d3e-49cd-afc5-ebabe330a264.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\2654a959-6d3e-49cd-afc5-ebabe330a264.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\27522c64-c6ce-45e5-8770-78434d68b52d.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\27522c64-c6ce-45e5-8770-78434d68b52d.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\2889b266-6861-4dba-8ab0-aaa0427a7291.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\2889b266-6861-4dba-8ab0-aaa0427a7291.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\29546579-cb8a-4569-821d-ba97e79b9b4d.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\29546579-cb8a-4569-821d-ba97e79b9b4d.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\2a4d0e72-f9a6-4c1b-94db-44494e780e67.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\2a4d0e72-f9a6-4c1b-94db-44494e780e67.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\2bdd9a08-194f-4b30-9c78-b9d9a84aa7b6.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\2bdd9a08-194f-4b30-9c78-b9d9a84aa7b6.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\2f27817c-a893-484e-b785-a4a7fad21e99.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\2f27817c-a893-484e-b785-a4a7fad21e99.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\46af7a2b-4e1c-41f6-844e-f1857a7608b8.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\46af7a2b-4e1c-41f6-844e-f1857a7608b8.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\51794b87-8a3f-47ca-8c57-cf5516b1e4f7.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\51794b87-8a3f-47ca-8c57-cf5516b1e4f7.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\655f899f-729f-4ea7-9100-09172410dfdb.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\655f899f-729f-4ea7-9100-09172410dfdb.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\675273c2-61a8-4580-8f8b-8d9de8be3a50.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\675273c2-61a8-4580-8f8b-8d9de8be3a50.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\78268523-d0ed-4303-b970-4fd00eb06341.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\78268523-d0ed-4303-b970-4fd00eb06341.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\826477ab-e046-4387-bc55-4307b30c2b79.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\826477ab-e046-4387-bc55-4307b30c2b79.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\85592bb4-8a40-4aae-8a00-d69347f336a4.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\85592bb4-8a40-4aae-8a00-d69347f336a4.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\8fe1d03f-0c96-4c19-8276-e3b13beaeece.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\8fe1d03f-0c96-4c19-8276-e3b13beaeece.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\921f0377-c057-414c-a68d-ab03134df3bb.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\921f0377-c057-414c-a68d-ab03134df3bb.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\9a3c4938-5662-47dc-b253-e98560533e4f.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\9a3c4938-5662-47dc-b253-e98560533e4f.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\a6fafdff-69e3-4fb1-9631-d59c3a7a83aa.webp",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\a6fafdff-69e3-4fb1-9631-d59c3a7a83aa.webp"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\acb9f56b-6dbe-4369-8e4d-37597f119d64.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\acb9f56b-6dbe-4369-8e4d-37597f119d64.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\ad733188-524e-415e-afe9-482c9abf7d5b.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\ad733188-524e-415e-afe9-482c9abf7d5b.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\aec384b8-57ca-4abf-aa42-2919b19b75f1.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\aec384b8-57ca-4abf-aa42-2919b19b75f1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\b98f8abb-ef32-4ad6-8f12-71ad6fbcb7b8.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\b98f8abb-ef32-4ad6-8f12-71ad6fbcb7b8.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\c177cbb6-fd73-4b65-bc21-4bed60b4229f.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\c177cbb6-fd73-4b65-bc21-4bed60b4229f.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\c6687424-91b1-477d-941d-200971523bb9.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\c6687424-91b1-477d-941d-200971523bb9.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\d32d076a-1d70-4b21-b2c2-6ea564b55943.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\d32d076a-1d70-4b21-b2c2-6ea564b55943.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\d5125005-ca62-43f6-b405-d41cbe47a417.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\d5125005-ca62-43f6-b405-d41cbe47a417.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\e0f316dc-94e4-46e3-a2ef-8d47b778a574.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\e0f316dc-94e4-46e3-a2ef-8d47b778a574.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\eb0c6a49-3345-490a-8c54-42c3697617f2.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\eb0c6a49-3345-490a-8c54-42c3697617f2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aocuoi\\ffcea865-039e-48a2-93ef-751a77a1362e.jpg",
+      "PackagePath": "staticwebassets\\images\\aocuoi\\ffcea865-039e-48a2-93ef-751a77a1362e.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\aodep1.jpg",
+      "PackagePath": "staticwebassets\\images\\aodep1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\banner1.jpg",
+      "PackagePath": "staticwebassets\\images\\banner1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\banner2.jpg",
+      "PackagePath": "staticwebassets\\images\\banner2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\banner3.jpg",
+      "PackagePath": "staticwebassets\\images\\banner3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu1.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu2.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu3.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu4.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu4.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu5.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu5.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu6.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu6.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\images\\dichvu\\469e8e0f-5606-4221-9a70-7cb4a8ff47b0.jpg",
+      "PackagePath": "staticwebassets\\images\\dichvu\\469e8e0f-5606-4221-9a70-7cb4a8ff47b0.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\templates\\send2.html",
+      "PackagePath": "staticwebassets\\templates\\send2.html"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\006.jpg",
+      "PackagePath": "staticwebassets\\uploads\\006.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\007.jpg",
+      "PackagePath": "staticwebassets\\uploads\\007.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\008.jpg",
+      "PackagePath": "staticwebassets\\uploads\\008.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\009.jpg",
+      "PackagePath": "staticwebassets\\uploads\\009.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\243e87c4-0391-4c27-ba3a-459f1b1fdb6e_daac0e1d-b07c-4ed6-a78c-bb56b1a91d51_Dichvucuoihoi3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\243e87c4-0391-4c27-ba3a-459f1b1fdb6e_daac0e1d-b07c-4ed6-a78c-bb56b1a91d51_Dichvucuoihoi3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\2d3e3c4a-445e-4dec-a872-7636a8033617_dichvu4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2d3e3c4a-445e-4dec-a872-7636a8033617_dichvu4.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\5597d34d-38d9-42c6-8561-0af1d6fc2a07_Dichvucuoihoi2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5597d34d-38d9-42c6-8561-0af1d6fc2a07_Dichvucuoihoi2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\71adcca0-6cc0-4210-880c-ff9a97d30688_dichvu3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\71adcca0-6cc0-4210-880c-ff9a97d30688_dichvu3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\89f426c6-bc05-424c-ac34-c67bf5610363_dichvu2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\89f426c6-bc05-424c-ac34-c67bf5610363_dichvu2.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\8a054012-ae9d-4716-ad2a-ab7c67ee3d48_009.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8a054012-ae9d-4716-ad2a-ab7c67ee3d48_009.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\8d6d42e3-f60f-4ec1-ace0-df5e2638399f_dichvu6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8d6d42e3-f60f-4ec1-ace0-df5e2638399f_dichvu6.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\9acb67cf-0f94-479d-a56e-a3af6b893fb9_dichvu1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9acb67cf-0f94-479d-a56e-a3af6b893fb9_dichvu1.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\c7c160a3-d57f-470a-85dd-8171e901d602_dichvu3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c7c160a3-d57f-470a-85dd-8171e901d602_dichvu3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\caf2c7ce-f9c2-46bf-b975-8e9692cbe882_tải xuống.webp",
+      "PackagePath": "staticwebassets\\uploads\\caf2c7ce-f9c2-46bf-b975-8e9692cbe882_tải xuống.webp"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\cf3ed75f-7b20-4482-a7e8-eceb5620568c_dichvu6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\cf3ed75f-7b20-4482-a7e8-eceb5620568c_dichvu6.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\daac0e1d-b07c-4ed6-a78c-bb56b1a91d51_Dichvucuoihoi3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\daac0e1d-b07c-4ed6-a78c-bb56b1a91d51_Dichvucuoihoi3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\e0bfabbe-6705-49ce-a7fb-f593ff69226d_dichvu5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e0bfabbe-6705-49ce-a7fb-f593ff69226d_dichvu5.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\e35ad4d2-4543-4c43-903d-03493c3dab5e_dichvu3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e35ad4d2-4543-4c43-903d-03493c3dab5e_dichvu3.jpg"
+    },
+    {
+      "Id": "D:\\WebCUOI5\\WebCUOI (1)\\WebCUOI\\WebCUOI\\wwwroot\\uploads\\ef7158d8-bbe8-45b1-98e4-2fd6e1c62748_dichvu5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ef7158d8-bbe8-45b1-98e4-2fd6e1c62748_dichvu5.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebCUOI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebCUOI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WebCUOI.props",
+      "PackagePath": "build\\WebCUOI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WebCUOI.props",
+      "PackagePath": "buildMultiTargeting\\WebCUOI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WebCUOI.props",
+      "PackagePath": "buildTransitive\\WebCUOI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

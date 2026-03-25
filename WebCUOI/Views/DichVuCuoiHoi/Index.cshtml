@@ -1,0 +1,95 @@
+﻿@model IEnumerable<WebCUOI.Models.DichVuCuoiHoi>
+
+@{
+    ViewData["Title"] = "Dịch Vụ Cưới Hỏi";
+}
+
+<h2 class="mb-3 text-center text-primary fw-bold" style="font-family: 'Playfair Display', serif;">
+    Danh Sách Dịch Vụ Cưới Hỏi
+</h2>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    @if (User.IsInRole("Admin"))
+    {
+        <a asp-action="Create" class="btn btn-success shadow-sm">
+            <i class="fas fa-plus me-2"></i> Thêm Dịch Vụ
+        </a>
+    }
+
+    <div class="input-group w-25">
+        <span class="input-group-text bg-white"><i class="fas fa-search"></i></span>
+        <input type="search" class="form-control" placeholder="Tìm kiếm..." id="searchInput" />
+    </div>
+</div>
+
+<table class="table table-hover align-middle shadow-sm rounded">
+    <thead class="table-dark text-white">
+        <tr>
+            <th>Ảnh</th>
+            <th>@Html.DisplayNameFor(model => model.TenDichVu)</th>
+            <th>@Html.DisplayNameFor(model => model.GiaDichVu)</th>
+            <th>@Html.DisplayNameFor(model => model.ThoiLuong)</th>
+            <th class="text-center">Hành Động</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td style="width: 110px;">
+                    @if (!string.IsNullOrEmpty(item.HinhAnhURL))
+                    {
+                        <img src="@item.HinhAnhURL" alt="@item.TenDichVu" class="img-thumbnail" style="max-width: 100px; max-height: 100px; object-fit: cover;" />
+                    }
+                    else
+                    {
+                        <span class="text-muted">Không có ảnh</span>
+                    }
+                </td>
+                <td class="fw-semibold">@item.TenDichVu</td>
+                <td>@item.GiaDichVu.ToString("C0")</td>
+                <td>@item.ThoiLuong</td>
+                <td class="text-center" style="width: 240px;">
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-sm btn-warning me-1" title="Sửa">
+                            <i class="fas fa-edit me-1"></i> Sửa
+                        </a>
+                        <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-sm btn-info me-1" title="Chi Tiết">
+                            <i class="fas fa-info-circle me-1"></i> Chi Tiết
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-sm btn-danger" title="Xóa" onclick="return confirm('Bạn có chắc muốn xóa dịch vụ này không?');">
+                            <i class="fas fa-trash-alt me-1"></i> Xóa
+                        </a>
+                    }
+                    else
+                    {
+                        <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-sm btn-info" title="Chi Tiết">
+                            <i class="fas fa-info-circle me-1"></i> Thuê Ngay
+                        </a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@section Scripts {
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <script>
+        // Tìm kiếm theo tên dịch vụ
+        const searchInput = document.getElementById('searchInput');
+        const tableBody = document.getElementById('tableBody');
+
+        searchInput.addEventListener('keyup', function () {
+            const filter = this.value.toLowerCase();
+            const rows = tableBody.getElementsByTagName('tr');
+
+            for (let row of rows) {
+                const tenDichVu = row.cells[1].textContent.toLowerCase();
+                row.style.display = tenDichVu.includes(filter) ? '' : 'none';
+            }
+        });
+    </script>
+}
